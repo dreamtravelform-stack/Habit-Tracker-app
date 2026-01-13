@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Habit Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="container">
+
+  <header>
+    <h1>MONTH OF <span>January</span></h1>
+  </header>
+
+  <div class="controls">
+    <button id="createBtn">Create habit</button>
+  </div>
+
+  <!-- Create Habit Form -->
+  <div id="createForm" class="create-form" style="display: none;">
+    <div class="form-header">
+      <button id="backBtn" class="back-btn">←</button>
+      <h2>Create habit</h2>
+      <button id="saveBtn" class="save-btn">SAVE</button>
+    </div>
+    <div class="form-body">
+      <div class="form-row">
+        <label for="nameInput">Name</label>
+        <div class="name-color">
+          <input type="text" id="nameInput" placeholder="e.g. Exercise" />
+          <label for="colorInput">Color</label>
+          <input type="color" id="colorInput" value="#81d4fa" />
+        </div>
+      </div>
+      <div class="form-row">
+        <label for="questionInput">Question</label>
+        <input type="text" id="questionInput" placeholder="e.g. Did you exercise today?" />
+      </div>
+      <div class="form-row">
+        <label for="frequencySelect">Frequency</label>
+        <select id="frequencySelect">
+          <option>Every day</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <label for="reminderSelect">Reminder</label>
+        <select id="reminderSelect">
+          <option>Off</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <label for="notesInput">Notes</label>
+        <textarea id="notesInput" placeholder="(Optional)"></textarea>
+      </div>
+    </div>
+  </div>
+
+  <!-- Desktop Table View -->
+  <div class="desktop-view">
+    <table>
+      <thead id="tableHead"></thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+  </div>
+
+  <!-- Mobile Scrollable View -->
+  <div class="mobile-view" id="mobileView"></div>
+
+  <!-- Celebration Canvas -->
+  <canvas id="celebrationCanvas"></canvas>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
